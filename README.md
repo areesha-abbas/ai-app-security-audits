@@ -4,7 +4,7 @@ A plain-English pre-launch security checklist for web apps built with AI coding 
 
 AI assistants are fast at building working features, but they often leave behind exposed keys, open database rules, missing rate limits, and unconfigured security headers. Use this checklist before launching to catch the gaps that leak user data or run up surprise API bills.
 
-> **esponsible Use:** Use this checklist only on apps you built or have written permission to test.
+> **Responsible Use:** Use this checklist only on apps you built or have written permission to test.
 
 ---
 
