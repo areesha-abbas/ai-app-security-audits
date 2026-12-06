@@ -1104,11 +1104,41 @@ const handler = async (req: Request): Promise<Response> => {
                   About
                 </p>
                 <h2 className="mt-2 text-2xl font-bold tracking-tight text-white sm:text-3xl">
-                  Honest audits, zero scare tactics
+                  Full-stack, backend &amp; DevOps engineer—not just a scanner
                 </h2>
                 <p className="mt-4 text-base leading-relaxed text-slate-300">
-                  I&apos;m a computer science student who builds with AI tools—and checks them the way an attacker would. AI coding assistants are great at getting your app working, but they routinely leave behind open database rules, exposed keys, and uncapped APIs. I use fixed prices, plain-English reports, and a no-findings, no-pay guarantee on audits so you can launch knowing what&apos;s actually protected.
+                  I&apos;m a Computer Science student and full-stack developer specializing in backend engineering, DevOps, and application security. I build with AI tools myself—and because I work hands-on with APIs, databases, auth flows, and deployment pipelines, I know the exact places where Lovable, Bolt, and Cursor cut corners.
                 </p>
+                <p className="mt-3 text-base leading-relaxed text-slate-300">
+                  Automated tools only flag surface warnings and leave you stuck fixing the code. I inspect your actual architecture—from Postgres row-level security and Edge Functions to Git history, rate limits, and hosting headers—ship clean fixes on a safe copy, and back every audit with a plain-English report and a no-findings, no-pay guarantee.
+                </p>
+
+                <div className="mt-6 grid gap-3 sm:grid-cols-3">
+                  <div className="rounded-xl border border-white/10 bg-[#0B1020]/70 p-4">
+                    <p className="font-mono text-xs font-semibold text-[#2EE6A6]">
+                      Backend Engineering
+                    </p>
+                    <p className="mt-1.5 text-xs leading-relaxed text-slate-300">
+                      REST/Edge APIs, JWT auth, Postgres &amp; RLS rules, rate limiting, and server-side validation.
+                    </p>
+                  </div>
+                  <div className="rounded-xl border border-white/10 bg-[#0B1020]/70 p-4">
+                    <p className="font-mono text-xs font-semibold text-[#2EE6A6]">
+                      DevOps &amp; Deployment
+                    </p>
+                    <p className="mt-1.5 text-xs leading-relaxed text-slate-300">
+                      Git history hygiene, env &amp; secret isolation, security headers, CORS, and dev/prod setups.
+                    </p>
+                  </div>
+                  <div className="rounded-xl border border-white/10 bg-[#0B1020]/70 p-4">
+                    <p className="font-mono text-xs font-semibold text-[#2EE6A6]">
+                      Security Testing
+                    </p>
+                    <p className="mt-1.5 text-xs leading-relaxed text-slate-300">
+                      Manual access-control checks, secret scanning, dependency audits, and abuse-cost protection.
+                    </p>
+                  </div>
+                </div>
 
                 <div className="mt-6 flex flex-wrap items-center gap-3">
                   <a
